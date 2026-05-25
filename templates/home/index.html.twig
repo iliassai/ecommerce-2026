@@ -48,6 +48,7 @@
             {% for product in products %}
             <div class="col">
                 <div class="card h-100">
+                    <img src="{{ asset('item.png') }}" class="card-img-top" alt="{{ product.title }}">
                     <div class="card-body">
                         <span class="badge bg-primary mb-2">{{ product.category.name }}</span>
                         <h5 class="card-title">{{ product.title }}</h5>
